@@ -11,4 +11,5 @@ Style Guide
 
 Docs:
 Gaming Design Document - GDD 
+
 Technical Design Document - TDD
