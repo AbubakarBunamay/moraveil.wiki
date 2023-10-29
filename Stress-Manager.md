@@ -36,5 +36,5 @@ Specifies the maximum magnitude of camera shake, controlling the intensity of ca
 ### Max Shake Duration
 Determines the maximum duration of camera shake when triggered by the stress manager.
 
-**NOTE: **
+**NOTE:**
 1. Set up by dragging the HUD elements triggering stress on inspector if not effect is visible 
