@@ -68,7 +68,7 @@ _Max Jumps_: Defines the maximum number of jumps allowed. This property can be m
 # Mouse Handler 
 This script is responsible for handling mouse input to control the rotation of the camera or view in your FPS controller. It allows the player to look around in the game world.
 
-Mouse handler properties 
+## Mouse handler properties 
 
 _Horizontal Speed_: This property represents the horizontal rotation speed when moving the mouse. It determines how fast the camera or view rotates horizontally in response to mouse movement.
 
