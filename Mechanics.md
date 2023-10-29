@@ -17,8 +17,3 @@ Specifies the color that objects will change to when illuminated by the flashlig
 ### Color Change Duration
 Defines how quickly objects change their color when illuminated by the flashlight.
 
-### Player's Camera
-References the camera through which the player views the game world.
-
-### Hit Info
-Contains information about what the flashlight's ray hits in the game world.
