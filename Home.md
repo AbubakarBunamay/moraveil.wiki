@@ -1,15 +1,9 @@
 Welcome to the Moraveil wiki!
 
-All info about repo is to be found Readme.md 
+Progress in Project "CodeQuest"
 
-Plan and progress in Project "CodeQuest"
 
-Get Started:
-Naming Conventions
-Asset List 
-Style Guide
 
 Docs:
-Gaming Design Document - GDD 
 
-Technical Design Document - TDD
+[Technical Design Document ](https://brocku-my.sharepoint.com/:w:/g/personal/ab20fx_brocku_ca/EXk8kIJMKPlKrcRbBMeMQd4BzXwc-EA202SJiN4yYA_onA?e=o0T8iQ)
