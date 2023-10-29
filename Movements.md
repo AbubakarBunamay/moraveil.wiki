@@ -33,7 +33,7 @@ _Original Center_: This property holds the original center of the character. You
 
 _Original Height_: Defines the original height of the character. You can use this property to control the character's size and interactions with the environment.
 
-## # Movement
+## Movement
 
 _Movement Speed_: Specifies the default movement speed of the character when not running. This value determines how fast the character moves in the game world and can be adjusted to change the character's base movement speed.
 
