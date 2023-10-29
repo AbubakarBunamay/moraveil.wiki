@@ -17,3 +17,18 @@ Specifies the color that objects will change to when illuminated by the flashlig
 ### Color Change Duration
 Defines how quickly objects change their color when illuminated by the flashlight.
 
+# Player Compass
+This is responsible for ensuring that a compass image accurately reflects the direction in which the player's camera is facing. It achieves this by continuously updating the compass's rotation based on the camera's rotation. To set it up you need to drag and drop this script to the compass image.
+
+![6](https://github.com/AbubakarBunamay/moraveil/assets/18227875/08bcd5b5-8405-4ced-9cd6-772b3030a178)
+
+## Flashlight properties
+
+### CamTransform
+This stores a reference to the camera's transform. It is essential for accessing the camera's rotation and orientation.
+
+
+
+# Interaction
+To be updated
+
