@@ -1,8 +1,8 @@
-The game uses a character controller component to control the player\
+The game uses a character controller component to control the player
 
 ![1](https://github.com/AbubakarBunamay/moraveil/assets/18227875/fd0ab73c-7399-4d2b-a069-66972bad4247)
 
-# Character Controller Properties
+# Character Controller 
 
 ## Slope Limit
 The "Slope Limit" property of the Character Controller is a crucial setting for controlling how steep of an incline the character can walk or move on. It defines the maximum slope angle (in degrees) that the character can traverse without losing footing or sliding. Setting a higher slope limit allows the character to navigate steeper terrain.
@@ -25,7 +25,7 @@ The "Radius" property specifies the radius of the character's collision capsule.
 ## Height
 The "Height" property sets the height of the character's collision capsule. Adjusting this property can affect the character's overall size and collision behavior.
 
-# FPS Controller Properties
+# FPS Controller 
 
 ## Character Height
 
