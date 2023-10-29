@@ -43,30 +43,34 @@ _Gravity_: Represents the gravitational force applied to the character, affectin
 
 ## Swimming
 
-_Swim Speed_: Determines the character's speed while swimming. This property can be customized in the Unity Inspector to control the character's swim speed.
+_Swim Speed_: Determines the character's speed while swimming. 
 
-_Swim Rotation Speed_: Controls the rotation speed of the character when swimming, and you can adjust this property in the Inspector.
+_Swim Rotation Speed_: Controls the rotation speed of the character when swimming.
 
 _Water Gravity_: Defines the gravity when the character is underwater. You can use this property to make the character feel buoyant or simulate underwater physics.
 
-_Is Underwater_: A toggle property in the Inspector, indicating whether the character is currently underwater. You can set this property to 'true' or 'false' as needed.
+_Is Underwater_: A toggle property in the Inspector, indicating whether the character is currently underwater. 
+
+**Floaty Camera:**
 
 _Cam Amplitude_: This property can be adjusted in the Inspector to control camera movement amplitude while swimming.
 
 _Cam Frequency_: Another property to adjust camera movement frequency while swimming, which can be customized in the Unity Inspector.
 
+**Swimming Stress:**
+
 _Swimming Stress Delay_: Specifies the delay before the character starts experiencing stress while underwater. You can modify this property in the Unity Inspector.
 
 ## Jumping
 
-_Jump Height_: A serialized field in the Inspector that determines the character's jump height. You can customize this property to control the character's jumping ability.
+_Jump Height_: A field in the Inspector that determines the character's jump height. You can customize this property to control the character's jumping ability.
 
-_Max Jumps_: Defines the maximum number of jumps allowed. This property can be modified in the Unity Inspector to set the maximum jump count.\
+_Max Jumps_: Defines the maximum number of jumps allowed. This  can be modified to set the maximum jump count.
 
 ![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/fda1ff66-38ea-4a93-ba9f-785f9ea06cc9)
 
 # Mouse Handler Properties
-This script is responsible for handling mouse input to control the rotation of the camera or view in your FPS controller. It allows the player to look around in the game world.
+This script is responsible for handling mouse input to control the rotation of the camera or view. It allows the player to look around in the game world.
 
 ## Mouse handler properties 
 
