@@ -22,7 +22,7 @@ This is responsible for ensuring that a compass image accurately reflects the di
 
 ![6](https://github.com/AbubakarBunamay/moraveil/assets/18227875/08bcd5b5-8405-4ced-9cd6-772b3030a178)
 
-## Flashlight properties
+## Compass properties
 
 ### CamTransform
 This stores a reference to the camera's transform. It is essential for accessing the camera's rotation and orientation.
