@@ -25,7 +25,7 @@ The "Radius" property specifies the radius of the character's collision capsule.
 ## Height
 The "Height" property sets the height of the character's collision capsule. Adjusting this property can affect the character's overall size and collision behavior.
 
-FPS Controller Properties
+# FPS Controller Properties
 
 ## Character Height
 
