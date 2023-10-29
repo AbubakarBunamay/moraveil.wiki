@@ -1,7 +1,8 @@
 
 ![4](https://github.com/AbubakarBunamay/moraveil/assets/18227875/ffba2aa6-5bcd-4430-8768-a15f382e90e6)
 
-## Max Stress: Defines the maximum stress level that the player can reach. This property sets the upper limit for the player's stress level.
+## Max Stress: 
+Defines the maximum stress level that the player can reach. This property sets the upper limit for the player's stress level.
 
 Stress Increase Rate: Determines the rate at which stress increases per second. This property controls how quickly the player's stress level rises during stressful events in the game.
 
