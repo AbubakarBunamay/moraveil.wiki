@@ -70,9 +70,9 @@ This script is responsible for handling mouse input to control the rotation of t
 
 Mouse handler properties 
 
-Horizontal Speed: This property represents the horizontal rotation speed when moving the mouse. It determines how fast the camera or view rotates horizontally in response to mouse movement.
+_Horizontal Speed_: This property represents the horizontal rotation speed when moving the mouse. It determines how fast the camera or view rotates horizontally in response to mouse movement.
 
-Vertical Speed: This property sets the vertical rotation speed when moving the mouse. It controls the speed at which the camera or view rotates vertically in response to mouse input.
+_Vertical Speed_: This property sets the vertical rotation speed when moving the mouse. It controls the speed at which the camera or view rotates vertically in response to mouse input.
 
 ![3](https://github.com/AbubakarBunamay/moraveil/assets/18227875/b140625e-5ca4-4ee7-84d9-14921576bcae)
 
