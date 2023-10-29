@@ -65,7 +65,7 @@ _Max Jumps_: Defines the maximum number of jumps allowed. This property can be m
 
 ![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/fda1ff66-38ea-4a93-ba9f-785f9ea06cc9)
 
-# Mouse Handler 
+# Mouse Handler Properties
 This script is responsible for handling mouse input to control the rotation of the camera or view in your FPS controller. It allows the player to look around in the game world.
 
 ## Mouse handler properties 
