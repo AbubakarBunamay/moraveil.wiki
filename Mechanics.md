@@ -8,7 +8,7 @@ The Flashlight Controller is a script designed to handle the flashlight feature 
 ### Flashlight
 This represents the actual light source of the flashlight. It can be turned on and off.
 
-### Maximum Raycast Distance
+###Raycast Distance
 Determines how far the flashlight's light can reach to detect objects.
 
 ### Target Color
