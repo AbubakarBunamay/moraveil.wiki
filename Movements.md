@@ -27,6 +27,8 @@ The "Height" property sets the height of the character's collision capsule. Adju
 
 # FPS Controller 
 
+![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/46cd4017-e5c3-4b29-b616-78f703bf3c0e)
+
 ## Character Height
 
 _Original Center_: This property holds the original center of the character. You can adjust this value to modify the character's center position, affecting collision behavior and interactions.
@@ -66,8 +68,6 @@ _Swimming Stress Delay_: Specifies the delay before the character starts experie
 _Jump Height_: A field in the Inspector that determines the character's jump height. You can customize this property to control the character's jumping ability.
 
 _Max Jumps_: Defines the maximum number of jumps allowed. This  can be modified to set the maximum jump count.
-
-![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/fda1ff66-38ea-4a93-ba9f-785f9ea06cc9)
 
 # Mouse Handler Properties
 This script is responsible for handling mouse input to control the rotation of the camera or view. It allows the player to look around in the game world.
