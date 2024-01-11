@@ -39,3 +39,7 @@ Determines the maximum duration of camera shake when triggered by the stress man
 
 **NOTE:**
 1. Set up by dragging the HUD elements triggering stress on inspector if not effect is visible 
+
+# Moraveil Scene Manager
+
+## SceneManager Properties
