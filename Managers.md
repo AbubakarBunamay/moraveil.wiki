@@ -42,4 +42,47 @@ Determines the maximum duration of camera shake when triggered by the stress man
 
 # Moraveil Scene Manager
 
+
 ## SceneManager Properties
+
+### pausemenuUI
+Reference to the pause menu UI GameObject.
+
+### restartmenuUI
+Reference to the restart menu UI GameObject.
+
+### settingsmenuUI
+Reference to the settings menu UI GameObject.
+
+### startmenuUI
+Reference to the start menu UI GameObject.
+
+### masterVolumeSlider
+Reference to the master volume slider 
+
+### musicVolumeSlider
+Reference to the music volume slider
+
+### sfxVolumeSlider
+Reference to the sfx volume slider
+
+### dialogueVolumeSlider
+Reference to the dialogue volume slider
+
+# Sound Manager
+
+## Sound Manager Property
+
+### audioMixer
+Reference to the master audio mixer
+
+# Lily Sound Manager
+
+
+## Lily Sound Manager Properties
+
+### lilySounds
+Reference to the all various lily sounds
+
+# Interaction Manager
+This manager has no properties to be referenced to but controls and sets up player to perform interactions overall. 
