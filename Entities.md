@@ -2,27 +2,32 @@ The Entities use the NavMesh to move around, they are set up by adding a NavMesh
  
 ![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/c669bca4-b669-4ddd-978c-69878a097144)
 
-# Entity State:
+# Entity Configurations:
+Remember if you change in prefab it will change for all entities but change in the scene would change only that entity.
+
+## Entity State:
 This dropdown menu allows you to manually set the initial state of the entity. 
 The options are:
 
 _Patrolling_: The default state where the entity moves between waypoints.
+
 _Chasing_: The state activated when the player is within the trigger distance.
+
 _Cooldown_: The state after chasing, where the entity enters a cooldown period.
 
-# Entity Distancetrigger:
+## Entity Distancetrigger:
 This field represents the trigger distance for activating the chase state when the player is nearby. Adjust this value to control when the entity switches to the chasing state.
 
-# Waypoints:
+## Waypoints:
 This array holds references to the waypoints that define the patrol path of the entity. Assign empty GameObjects representing waypoints to create a patrol route.
 
-# Cooldown Duration:
+## Cooldown Duration:
 This field specifies the duration of the cooldown state after chasing. During cooldown, the entity won't chase the player. Adjust this value based on the desired behavior
 
-# Entity Stress Increase Rate:
+## Entity Stress Increase Rate:
 Sets the rate at which the entity's stress increases while chasing the player. Higher values result in faster stress buildup.
 
-# Entity Stress Decrease Rate:
+## Entity Stress Decrease Rate:
 Determines the rate at which the entity's stress decreases when not chasing the player. Higher values result in faster stress reduction.
 
 # Setting Up Waypoints for Entity Patrolling
