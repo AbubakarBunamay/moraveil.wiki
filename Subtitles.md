@@ -24,4 +24,4 @@ See example below
 
 **Note**
 
-Ensure that dialogue lines and pause durations are entered accurately to maintain synchronization with the audio/visual elements in your game.
+Ensure that dialogue lines and pause durations are entered accurately to maintain synchronization with the audio/visual elements.
