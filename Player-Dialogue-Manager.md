@@ -11,4 +11,5 @@ The PlayerDialogManager script is responsible for managing and playing various d
 ## Usage:
 Assign AudioClips assets to the inspector.
 
-![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/acda141c-f902-4688-9151-474f7052d48b)
+
+![image](https://github.com/AbubakarBunamay/moraveil/assets/18227875/205dbdde-ef9f-4cfb-835f-c7b4eb58eed1)
